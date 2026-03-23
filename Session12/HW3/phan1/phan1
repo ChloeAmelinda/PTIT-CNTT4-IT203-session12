@@ -1,0 +1,2 @@
+Phải gọi registerOutParameter() trước khi execute để JDBC biết kiểu dữ liệu và vị trí của tham số OUT.
+Với kiểu DECIMAL trong SQL, sử dụng Types.DECIMAL để đăng ký.

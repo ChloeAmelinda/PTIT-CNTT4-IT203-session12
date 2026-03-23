@@ -1,0 +1,4 @@
+ PreparedStatement bảo vệ khỏi SQL
+ Injection nhờ cơ chế biên dịch trước và truyền tham số riêng biệt,
+  khiến dữ liệu đầu vào không thể thay
+  đổi cấu trúc câu lệnh SQL.

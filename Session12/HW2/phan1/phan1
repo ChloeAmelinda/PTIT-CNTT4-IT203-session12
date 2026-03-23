@@ -1,0 +1,3 @@
+PreparedStatement sử dụng cơ chế truyền tham số theo kiểu dữ liệu (setDouble, setInt),
+ giúp JDBC tự xử lý định dạng số theo chuẩn SQL,
+ không phụ thuộc vào dấu chấm/phẩy của locale hệ điều hành.

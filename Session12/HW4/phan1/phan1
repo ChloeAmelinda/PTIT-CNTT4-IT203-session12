@@ -1,0 +1,4 @@
+PreparedStatement giúp tái sử dụng câu lệnh SQL đã được
+biên dịch trước, giảm số lần parse và optimize, từ đó
+tăng hiệu năng đáng kể. Khi kết hợp với batch processing,
+ tốc độ xử lý dữ liệu lớn được cải thiện rõ rệt.
